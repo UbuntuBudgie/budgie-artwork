@@ -1,3 +1,11 @@
+budgie-artwork (0.24.0) tenacious; urgency=medium
+
+  * Latest pocillo gtk theme which include 10.10.4 budgie support
+  * d/control from the sddm theme add kimageformat6-plugins to allow theme
+     to use a wider range of wallpaper types
+
+ -- David Mohammed <fossfreedom@ubuntu.com>  Wed, 04 Nov 2026 20:30:58 +0000
+
 budgie-artwork (0.23.1) stonking; urgency=medium
 
   * Rebuild with SDDM theme faces
