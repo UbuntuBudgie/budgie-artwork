@@ -1,3 +1,10 @@
+budgie-artwork (0.24.1) tenacious; urgency=medium
+
+  * Pull the latest source git submodules
+  * Recompile pocillo-gtk-theme from the latest source
+
+ -- David Mohammed <fossfreedom@ubuntu.com>  Sat, 19 Dec 2026 19:07:25 +0000
+
 budgie-artwork (0.24.0) tenacious; urgency=medium
 
   * Latest pocillo gtk theme which include 10.10.4 budgie support
