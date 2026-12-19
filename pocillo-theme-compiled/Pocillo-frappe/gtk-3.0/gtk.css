@@ -5369,6 +5369,7 @@ window.background > box.vertical > box.vertical box.vertical > grid.horizontal b
   padding-left: 8px;
 }
 
+.budgie-menu,
 .budgie-popover {
   border-style: solid;
   border-width: 1px;
@@ -5378,60 +5379,75 @@ window.background > box.vertical > box.vertical box.vertical > grid.horizontal b
   background-clip: padding-box;
   background-color: #292C3C;
 }
+.budgie-menu .container,
 .budgie-popover .container {
   padding: 2px;
 }
+.budgie-menu border,
 .budgie-popover border {
   border: none;
   background-color: transparent;
 }
+.budgie-menu scrolledwindow.sidebar:not(.categories) label,
 .budgie-popover scrolledwindow.sidebar:not(.categories) label {
   padding: 4px 6px;
 }
+.budgie-menu row,
 .budgie-popover row {
   padding: 0;
 }
+.budgie-menu row:hover,
 .budgie-popover row:hover {
   box-shadow: none;
 }
+.budgie-menu button.flat:not(.image-button),
 .budgie-popover button.flat:not(.image-button) {
   min-height: 28px;
   padding: 0 8px;
   color: #C6D0F5;
   font-weight: normal;
 }
+.budgie-menu button.flat:not(.image-button):disabled,
 .budgie-popover button.flat:not(.image-button):disabled {
   color: rgba(198, 208, 245, 0.5);
 }
-.budgie-popover.budgie-menu .container {
-  padding: 0;
-}
-.budgie-popover.budgie-menu scrollbar,
-.budgie-popover.budgie-menu entry.search {
+
+.budgie-menu-window {
   background-color: transparent;
 }
-.budgie-popover.budgie-menu entry.search {
+.budgie-menu-window .budgie-menu .container {
+  padding: 0;
+}
+.budgie-menu-window .budgie-menu scrollbar,
+.budgie-menu-window .budgie-menu entry.search {
+  background-color: transparent;
+}
+.budgie-menu-window .budgie-menu entry.search {
   border-bottom: 1px solid rgba(198, 208, 245, 0.2);
   border-image: none;
   border-radius: 0;
   box-shadow: none;
   font-size: 120%;
 }
-.budgie-popover.budgie-menu button.flat:not(.image-button) {
+.budgie-menu-window .budgie-menu button.flat:not(.image-button) {
   min-height: 32px;
   padding: 0 8px;
   border-radius: 0;
 }
-.budgie-popover.budgie-menu button.flat:not(.image-button):drop(active):not(:active), .budgie-popover.budgie-menu button.flat:not(.image-button):hover:not(:active) {
+.budgie-menu-window .budgie-menu button.flat:not(.image-button):drop(active):not(:active), .budgie-menu-window .budgie-menu button.flat:not(.image-button):hover:not(:active) {
   transition-property: all, border-image, background-size, background-image, background-color;
   transition-duration: 75ms, 225ms, 300ms, 1200ms, 0ms;
 }
-.budgie-popover.budgie-menu button.flat:not(.image-button):checked {
+.budgie-menu-window .budgie-menu button.flat:not(.image-button):checked {
   background-color: rgba(140, 170, 238, 0.24);
 }
-.budgie-popover.budgie-menu button.flat:not(.image-button):checked:disabled {
+.budgie-menu-window .budgie-menu button.flat:not(.image-button):checked:disabled {
   background-color: transparent;
 }
+.budgie-menu-window .budgie-menu-arrow {
+  color: #292C3C;
+}
+
 .budgie-popover.user-menu .container {
   padding: 8px;
 }
